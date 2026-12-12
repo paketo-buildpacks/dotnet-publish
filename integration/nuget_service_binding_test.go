@@ -86,7 +86,7 @@ func testNugetConfig(t *testing.T, context spec.G, it spec.S) {
 <configuration>
   <packageSources>
     <clear />
-    <add key="nuget" value="%s" />
+    <add key="nuget" value="%s" allowInsecureConnections="true" />
   </packageSources>
 </configuration>`, serverURI)), os.ModePerm)).To(Succeed())
 

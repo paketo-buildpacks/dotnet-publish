@@ -59,10 +59,10 @@ func testDefaultApps(t *testing.T, context spec.G, it spec.S) {
 			Expect(os.RemoveAll(source)).To(Succeed())
 		})
 
-		context("given a source application with .NET Core 8", func() {
+		context("given a source application with .NET 10", func() {
 			it("should build (and rebuild) a working OCI image", func() {
 				var err error
-				source, err := occam.Source(filepath.Join("testdata", "source_8"))
+				source, err := occam.Source(filepath.Join("testdata", "source_10"))
 				Expect(err).NotTo(HaveOccurred())
 
 				var logs fmt.Stringer
@@ -95,14 +95,14 @@ func testDefaultApps(t *testing.T, context spec.G, it spec.S) {
 				Expect(err).NotTo(HaveOccurred())
 				containers[container.ID] = ""
 
-				Eventually(container).Should(Serve(ContainSubstring("source_8")).OnPort(8080))
+				Eventually(container).Should(Serve(ContainSubstring("source_10")).OnPort(8080))
 			})
 		})
 
-		context("given a source application with .NET 9", func() {
+		context("given a source application with .NET 11", func() {
 			it("should build a working OCI image", func() {
 				var err error
-				source, err := occam.Source(filepath.Join("testdata", "source_9"))
+				source, err := occam.Source(filepath.Join("testdata", "source_11"))
 				Expect(err).NotTo(HaveOccurred())
 
 				var logs fmt.Stringer
@@ -126,7 +126,7 @@ func testDefaultApps(t *testing.T, context spec.G, it spec.S) {
 				Expect(err).NotTo(HaveOccurred())
 				containers[container.ID] = ""
 
-				Eventually(container).Should(Serve(ContainSubstring("source_9")).OnPort(8080))
+				Eventually(container).Should(Serve(ContainSubstring("source_11")).OnPort(8080))
 			})
 		})
 
