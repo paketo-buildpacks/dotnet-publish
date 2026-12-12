@@ -1,11 +1,11 @@
 {
   "version": 3,
   "targets": {
-    "net8.0": {}
+    "net11.0": {}
   },
   "libraries": {},
   "projectFileDependencyGroups": {
-    "net8.0": []
+    "net11.0": []
   },
   "packageFolders": {
     "/root/.nuget/packages/": {}
@@ -13,24 +13,24 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/tmp/source_8/source_8.csproj",
-      "projectName": "source_8",
-      "projectPath": "/tmp/source_8/source_8.csproj",
+      "projectUniqueName": "/tmp/fixtures/source_11/source_11.csproj",
+      "projectName": "source_11",
+      "projectPath": "/tmp/fixtures/source_11/source_11.csproj",
       "packagesPath": "/root/.nuget/packages/",
-      "outputPath": "/tmp/source_8/obj/",
+      "outputPath": "/tmp/fixtures/source_11/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/root/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
-        "net8.0"
+        "net11.0"
       ],
       "sources": {
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net8.0": {
-          "targetAlias": "net8.0",
+        "net11.0": {
+          "targetAlias": "net11.0",
           "projectReferences": {}
         }
       },
@@ -38,11 +38,17 @@
         "warnAsError": [
           "NU1605"
         ]
-      }
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "all"
+      },
+      "SdkAnalysisLevel": "9.0.100"
     },
     "frameworks": {
-      "net8.0": {
-        "targetAlias": "net8.0",
+      "net11.0": {
+        "targetAlias": "net11.0",
         "imports": [
           "net461",
           "net462",
@@ -62,7 +68,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.100-rc.2.23502.2/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
